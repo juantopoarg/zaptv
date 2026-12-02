@@ -276,10 +276,11 @@ const DEFAULTS=[
  {"name": "MMillan", "src": "https://www.youtube.com/@MMillan", "list": "UUpaYVFs6zQ538_UMxZ0hCyQ", "cat": "Naturaleza"},
  {"name": "Memorias de Pez", "src": "https://www.youtube.com/@MemoriasDePez", "list": "UUPH3Oz99Y_jrVBCQMjQZNSg", "cat": "Historia"},
  {"name": "Memorias de Pez (General)", "src": "https://www.youtube.com/@MemoriasDePez", "list": "UUPH3Oz99Y_jrVBCQMjQZNSg", "cat": "General"},
- {"name": "Historias Innecesarias", "src": "https://www.youtube.com/@Historias.Innecesarias", "list": "UUoGBPBXyq28cE4g2TaB6lRQ", "cat": "General"}
+ {"name": "Historias Innecesarias", "src": "https://www.youtube.com/@Historias.Innecesarias", "list": "UUoGBPBXyq28cE4g2TaB6lRQ", "cat": "General"},
+ {"name": "Un Mundo Inmenso", "src": "https://www.youtube.com/@UnMundoInmenso", "list": "UUdwdFOhBP9CoAOlHDTmTxaw", "cat": "Documentales"}
 ];
 const REMOVED_DEFAULTS=["UUNXmVe2tY_qbmv0y6TsAKlw"];   // Coffe TV
-const DEFAULTS_VER=4;
+const DEFAULTS_VER=5;
 let channels=LS('zap_channels',DEFAULTS).map(c=>({...c,cat:c.cat||'General'}));
 let cur=LS('zap_cur',0), vol=LS('zap_vol',80), filter=LS('zap_filter',''), muted=false;
 if(LS('zap_defv',0)<DEFAULTS_VER){
